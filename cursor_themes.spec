@@ -1,14 +1,14 @@
 %define name    cursor_themes
 
 %define version 0.0.5
-%define release 9
+%define release 10
 
 Summary:	A Collection of cursor themes for XFree86 4.3 or later
 Name:		%{name}
 Version:	%{version}
 Release:	%{release}
 License:	GPL
-Url:		https://kde-look.org
+Url:		https://store.kde.org/
 BuildArch:	noarch
 Group:		Graphical desktop/Other
 Source:		choose_cursor
